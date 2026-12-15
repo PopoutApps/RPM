@@ -1,5 +1,5 @@
 Name:           popout3d
-Version:        1.7.00
+Version:        1.7.01
 Release:        1%{?dist}
 Summary:        Pop-out 3D image viewer
 License:        GPL-3.0-or-later
@@ -47,6 +47,9 @@ appstream-util validate-relax --nonet %{buildroot}%{_datadir}/metainfo/com.githu
 %{_datadir}/icons/hicolor/*/apps/com.github.PopoutApps.popout3d.png
 
 %changelog
+* Tue Dec 15 2026 Chris <popout.apps@yahoo.com> - 1.7.01-1
+- Update to 1.7.01
+
 * Tue Dec 01 2026 Chris <popout.apps@yahoo.com> - 1.7.00-1
 - Update to 1.7.00
 
